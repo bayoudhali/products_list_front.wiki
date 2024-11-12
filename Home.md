@@ -46,7 +46,7 @@ This frontend application is designed to display and interact with a product lis
 
 ## 4. Project Structure
 
-![image](https://github.com/user-attachments/assets/4722020d-8f65-460a-9924-b61f245d40c3)
+![image](https://github.com/user-attachments/assets/3102ba81-91ca-4012-9663-691692fcd8c6)
 
 * **Component-based architecture:** The application is built using a modular approach where each UI component is self-contained.
 * **MobX for state management:** State is centralized and managed through MobX stores, allowing for reactivity and cleaner code.
