@@ -54,7 +54,7 @@ This frontend application is designed to display and interact with a product lis
 
 ## 5. Design Pattern
 
-![image](https://github.com/user-attachments/assets/c8f50869-c782-44b3-ad2b-7efab2f1ec81)
+![image](https://github.com/user-attachments/assets/ea099719-9912-4227-9356-9c9da0eded61)
 
 This architectural blueprint for a React project demonstrates a well-organized and efficient structure where reusable components, built with TypeScript interfaces and styled using Sass, form the foundation. These components are utilized by various pages, which then communicate with the MobX store. The store acts as the **single source of truth**, ensuring consistent and centralized state management across the application. Service functions, invoked by the store, handle the logic and processing needed before interacting with external APIs. This flow ensures a clear separation of concerns, promotes reusability, and maintains a robust and scalable architecture, enhancing both development and maintenance efficiency.
 
